@@ -1,2 +1,2 @@
 # spreadsheet-json
-Convert spreadsheet to json
+Convert spreadsheets to json
